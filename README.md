@@ -17,6 +17,8 @@ On the download page, open **Assets** and choose your file:
 | `SyncX-…-Setup.exe` | Windows 10 or 11 (64-bit) |
 | `SyncX-for-Premiere.ccx` | SyncX panel inside Premiere Pro 25.6 or newer (needs the app too) |
 
+<p align="center"><a href="images/install-mac-en.png"><img src="images/install-mac-en.png" width="49%" alt="How to install SyncX on a Mac in 4 steps"></a> <a href="images/install-win-en.png"><img src="images/install-win-en.png" width="49%" alt="How to install SyncX on Windows in 4 steps"></a></p>
+
 ## Install on a Mac
 
 1. Open the `.dmg` file and drag SyncX onto Applications. Choose **Replace** if it asks.
@@ -54,6 +56,8 @@ you or your videos. You can also choose **Project > Check for updates**, or turn
 SyncX-ը համաժամեցնում է տեսախցիկների և ձայնագրիչների ֆայլերը ըստ ձայնի։
 
 **[Ներբեռնել վերջին տարբերակը](https://github.com/davitavetisian/syncx/releases/latest)**: բացեք **Assets** բաժինը և ընտրեք ձեր ֆայլը։
+
+<p align="center"><a href="images/install-mac-hy.png"><img src="images/install-mac-hy.png" width="49%" alt="Ինչպես տեղադրել SyncX-ը Mac-ի վրա"></a> <a href="images/install-win-hy.png"><img src="images/install-win-hy.png" width="49%" alt="Ինչպես տեղադրել SyncX-ը Windows-ի վրա"></a></p>
 
 ### Տեղադրում Mac-ի վրա
 
@@ -95,6 +99,8 @@ SyncX синхронизирует файлы с камер и аудиорек�
 
 **[Скачать последнюю версию](https://github.com/davitavetisian/syncx/releases/latest)**: откройте раздел **Assets** и выберите свой файл.
 
+<p align="center"><a href="images/install-mac-ru.png"><img src="images/install-mac-ru.png" width="49%" alt="Как установить SyncX на Mac"></a> <a href="images/install-win-ru.png"><img src="images/install-win-ru.png" width="49%" alt="Как установить SyncX на Windows"></a></p>
+
 ### Установка на Mac
 
 Нужна macOS 12 или новее.
@@ -134,3 +140,9 @@ SyncX синхронизирует файлы с камер и аудиорек�
 
 Python (PSF license), NumPy (BSD), Qt for Python (LGPL-3.0, source at code.qt.io) and
 FFmpeg (GPL, source at ffmpeg.org). They keep their own licenses.
+
+## Author
+
+© 2026 Davit Avetisyan
+
+Made with the help of [Claude](https://claude.ai), an AI assistant by Anthropic.
